@@ -30,6 +30,20 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="api"
+        options={{
+          title: 'API',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="network" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="local-api"
+        options={{
+          title: 'Local DB',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="server.rack" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }
